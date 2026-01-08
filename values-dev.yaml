@@ -1,0 +1,11 @@
+operatorGroups:
+  - name: openshift-gitops-operatorgroup
+    createNamespace: false # Namespace is already created
+    targetOwnNamespace: true
+operators:
+  - channel: gitops-1.14 # Check Red Hat docs for the latest stable channel
+    installPlanApproval: Automatic
+    name: openshift-gitops-operator
+    source: redhat-operators
+    sourceNamespace: openshift-marketplace
+    namespace: openshift-gitops-operator’
